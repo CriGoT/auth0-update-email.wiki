@@ -23,30 +23,17 @@ Before creating the command make sure you have all the information collected whi
     wt create --name *eu* --no-merge --no-parse --prod --secret AUTH0_DOMAIN=**Application Domain** --secret  AUTH0_MANAGEMENT_TOKEN=**JWT Token** --secret AUTH0_CLIENT_ID=**Application Client ID** --secret AUTH0_CLIENT_SECRET=**Application Client Secret** --secret AUTH0_CONNECTION=**Application Connection Name** https://raw.githubusercontent.com/CriGoT/auth0-update-email/standalone/build/bundle.wt.js
     ~~~     
 
-2. Once the command completes it will display the url that you can use to access the application. Copy it removing the ````?webtask_no_cache=1```
+2. Once the command completes it will display the url that you can use to access the application, copy it for the next process.
 
     ~~~
     Webtask created
 
     You can access your webtask at the following url:
 
-    https://webtask.it.auth0.com/api/run/.../eu?webtask_no_cache=1
+    https://webtask.it.auth0.com/api/run/.../eu
     ~~~
 
 # Register callback in Auth0
-
 To succesfully run the application there is on additional step. You must register the webtask URL as a callback for the application
 
-1. Login to the [Auth0 Management Portal](https://manage.auth0.com)
-
-2. Navigate to the [Applications](https://manage.auth0.com/#/) section and open the application settings
-
-   <img src='https://cloud.githubusercontent.com/assets/1936786/14945122/15004e56-0fe0-11e6-9ff7-4ebd7fab2c45.png' widht='800' />
-
-3. In the field *Allowed Callback URLs* enter the address displayed after creating the webtask.
-   
-   <img src='https://cloud.githubusercontent.com/assets/1936786/14945121/14d648cc-0fe0-11e6-9081-99d97b1679c0.png' widht='800' />
-
-4. Scroll down and click **Save Changes**
-
-You can now verify the application is working by browsing the webtask url.
+The steps required to register the callback can be found [here](Register Callback)
