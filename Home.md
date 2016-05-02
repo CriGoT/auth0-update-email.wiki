@@ -1,4 +1,3 @@
-
 #Why?
  
 [Auth0](http://auth0.com) is an authentication broker that supports social identity providers as well as enterprise identity providers such as Active Directory, LDAP, Google Apps, Salesforce.
@@ -27,7 +26,7 @@ There are some things you may want to know before trying the code:
  - You must register the application in your Auth0 tenant.
 
 If you want to install the application you have two options
+ - Install on [webtask.io](Webtask Git Deployment)
  - Install on [your own server](Server Deployment)
- - Install on [webtask.io](Webtask Deployment)
  
 If you want to understand how the application works you can review the [process flow](How does it work)
