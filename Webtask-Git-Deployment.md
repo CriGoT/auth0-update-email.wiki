@@ -1,4 +1,4 @@
-This document will explain you how to run the application in a [webtask.io](https://webtask.io) server using the code in the repo, if you want to build, or modify, the application visit this [page](Webtask Deployment) 
+This document will explain you how to run the application in a [webtask.io](https://webtask.io) server using the code in this repo, if you want to build, or modify, the application visit this [page](Webtask Deployment) 
 
 # Initialize the Webtask Container
 
