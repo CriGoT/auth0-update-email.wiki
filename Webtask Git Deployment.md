@@ -20,7 +20,7 @@ Before creating the command make sure you have all the information collected whi
 1. Execute the following command replacing the values of the secrets and the name of the webtask if you want to.
     
     ~~~
-    wt create --name *eu* --no-merge --no-parse --prod --secret AUTH0_DOMAIN=**Application Domain** --secret  AUTH0_MANAGEMENT_TOKEN=**JWT Token** --secret AUTH0_CLIENT_ID=**Application Client ID** --secret AUTH0_CLIENT_SECRET=**Application Client Secret** --secret AUTH0_CONNECTION=**Application Connection Name** https://raw.githubusercontent.com/CriGoT/auth0-update-email/master/build/bundle.wt.js
+    wt create --name *eu* --no-merge --no-parse --prod --secret AUTH0_DOMAIN=**Application Domain** --secret  AUTH0_MANAGEMENT_TOKEN=**JWT Token** --secret AUTH0_CLIENT_ID=**Application Client ID** --secret AUTH0_CLIENT_SECRET=**Application Client Secret** --secret AUTH0_CONNECTION=**Application Connection Name** https://raw.githubusercontent.com/CriGoT/auth0-update-email/standalone/build/bundle.wt.js
     ~~~     
 
 2. Once the command completes it will display the url that you can use to access the application. Copy it removing the ````?webtask_no_cache=1```
