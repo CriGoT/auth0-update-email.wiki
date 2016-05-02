@@ -25,9 +25,9 @@ There are some things you may want to know before trying the code:
  - The application only supports one [Auth0 database connection](https://auth0.com/docs/connections/database) per deployment. 
  - The application uses v2 of the [Auth0 Management API](https://auth0.com/docs/api/v2) so it needs a JWT token, see this [post](https://auth0.com/blog/2014/12/02/using-json-web-tokens-as-api-keys/) for details on how the token is used.  
  - You must register the application in your Auth0 tenant.
- 
+
 If you want to install the application you have two options
- - Install on [your own server](Server Instructions)
- - Install on [webtask.io](Webtask Instructions)
+ - Install on [your own server](Server Deployment)
+ - Install on [webtask.io](Webtask Deployment)
  
 If you want to understand how the application works you can review the [process flow](How does it work)

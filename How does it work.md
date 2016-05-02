@@ -2,7 +2,7 @@
 
 The application is an [ExpressJS](http://expressjs.com) application that [React](http://facebook.github.io/react/) on the client to implement all user interactions.
 
-Since the application is designe to be deployed either on [your own server](Server Instructions) or [webtask.io](Webtask Instructions) the application is bundled using [webpack](http://webpack.github.io/) so single file is required to run the application.
+Since the application is designe to be deployed either on [your own server](Server Deployment) or [webtask.io](Webtask Deployment) the application is bundled using [webpack](http://webpack.github.io/) so single file is required to run the application.
 
 Additionally the application uses two components of the Auth0 developer tools:
  
