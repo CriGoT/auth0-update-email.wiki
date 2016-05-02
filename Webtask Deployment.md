@@ -48,9 +48,7 @@ Before creating the command make sure you have all the information collected whi
 
     ~~~
     Webtask created
-
     You can access your webtask at the following url:
-
     https://webtask.it.auth0.com/api/run/.../eu
     ~~~
 

@@ -39,15 +39,15 @@ Before starting make sure to have completed the [creation of the application Aut
 
 To run the application on your own machine execute
 
-    ~~~
-    npm start
-    ~~~
+  ~~~
+  npm start
+  ~~~
 
 To run in a different server copy the ```build\bundle.js``` file and execute 
 
-    ~~~
-    node bundle.js
-    ~~~
+  ~~~
+  node bundle.js
+  ~~~
 
 # Register callback in Auth0
 
