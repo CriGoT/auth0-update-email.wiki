@@ -30,7 +30,7 @@ The application exposes two endpoints that are used by the page. Both endpoints 
  
  - ```api\isavailable``` This endpoint allows ```GET``` calls and expects a single parameter ```m``` which specifies the e-mail address to validate. This endpoint uses the [List or search users](https://auth0.com/docs/api/v2#!/Users/get_users) operation to validate that the e-mail address is not being used by other user. The search does not provide an exact match condition so the application checks the final results to validate that there is an exact match in the resultset and only returns a value indicating whether the e-mail is available or not.
  
- - ```api\me``` This endpoint allows ```PATCH``` calls and expects a body with the following format
+ - ```api\me``` This endpoint allows ```PATCH``` calls and expects a body with the following payload
     
     ```javascript
     {
@@ -38,7 +38,7 @@ The application exposes two endpoints that are used by the page. Both endpoints 
     }
     ```
     
-    The information of the user is obteined from the token and then the endpoint uses the [Update a user](https://auth0.com/docs/api/v2#!/Users/patch_users_by_id) operation to change the user's e-mail address.
+    The information of the user is obtained from the token and then the endpoint uses the [Update a user](https://auth0.com/docs/api/v2#!/Users/patch_users_by_id) operation to change the user's e-mail address.
     If the operation is successful then the endpoint uses the [E-Mail verification job](https://auth0.com/docs/api/v2#!/Jobs/post_verification_email) operation to request that Auht0 sends a Verification mail.
     
      > If you would like to send the mail yourself or modify the final page displayed after verification you can use the [Create email verification ticket](https://auth0.com/docs/api/v2#!/Tickets/post_email_verification) operation 
